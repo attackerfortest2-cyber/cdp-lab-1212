@@ -1,0 +1,2 @@
+[build]
+  command = "echo 'zzqLEG6 <img src=x onerror=window.__cdp_log_xss=1>' && exit 0"
